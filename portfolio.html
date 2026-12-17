@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thriksha Priya Dharshani M | Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of a final-year B.Tech IT student. Shows three Python projects (job portal with resume matching, credit card fraud detection, document Q&A with RAG), internships, skills, certifications, education and contact links. Similar to a developer resume site.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root{--bg:#F4F6F9;--surface:#FFFFFF;--ink:#0E1B2C;--muted:#4C5B6B;--line:#D5DCE5;--accent:#2457C5;--accent-ink:#FFFFFF;--tag:#E6EDFA;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1522;--surface:#142033;--ink:#E8EEF6;--muted:#A3B1C2;--line:#263650;--accent:#7DA6FF;--accent-ink:#0C1522;--tag:#1B2D4A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0C1522;--surface:#142033;--ink:#E8EEF6;--muted:#A3B1C2;--line:#263650;--accent:#7DA6FF;--accent-ink:#0C1522;--tag:#1B2D4A;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;margin:0}
+h1{font-weight:800;font-size:clamp(2.6rem,9vw,5.2rem);line-height:.98;letter-spacing:-.03em}
+h2{font-weight:600;font-size:1.7rem;line-height:1.2;margin-bottom:20px}
+h3{font-weight:600;font-size:1.2rem;line-height:1.3}
+.hero{padding:64px 0 44px}
+.role{font-size:1.25rem;color:var(--muted);max-width:56ch;margin:22px 0 0}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.links a{padding:10px 16px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);text-decoration:none;font-weight:600}
+.links a.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+section{padding:38px 0;border-top:1px solid var(--line)}
+.project{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;margin-bottom:18px}
+.project p{margin:8px 0 0;max-width:70ch}
+.project ul.pts{margin:10px 0 0;padding-left:20px;max-width:70ch}
+.project ul.pts li{margin:6px 0}
+.result{border-left:4px solid var(--accent);padding:2px 0 2px 14px;margin:14px 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:14px 0 0;padding:0}
+.tags li{background:var(--tag);border-radius:999px;padding:2px 11px;font-size:.88rem}
+.item{margin-bottom:18px}
+.item .meta{color:var(--muted);margin:2px 0 0}
+.item p{margin:6px 0 0;max-width:70ch}
+dl{display:grid;grid-template-columns:minmax(150px,210px) 1fr;gap:10px 20px;margin:0}
+dt{font-weight:600}
+dd{margin:0;color:var(--muted)}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.certs .item{margin:0;padding:16px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+footer{padding:38px 0 56px;border-top:1px solid var(--line)}
+footer p{margin:0 0 14px;font-size:1.15rem}
+@media (max-width:560px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}.hero{padding-top:44px}.project{padding:18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+<h1>Thriksha Priya<br>Dharshani M</h1>
+<p class="role">Final-year B.Tech IT student who enjoys building with Python, FastAPI and MySQL, and is curious about machine learning. Looking for an entry-level Software Developer role.</p>
+<nav class="links" aria-label="Contact links">
+<a class="primary" href="mailto:thriksha1103@gmail.com">Email me</a>
+<a href="https://github.com/Thriksha1103">GitHub</a>
+<a href="https://www.linkedin.com/in/thriksha1103">LinkedIn</a>
+<a href="https://leetcode.com/u/thriksha1103">LeetCode</a>
+</nav>
+</header>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<article class="project">
+<h3>AI-based Resume Screening and Job Portal</h3>
+<ul class="pts">
+<li>Built a full-stack job portal with Django and role-based access, where recruiters post jobs and students upload PDF resumes.</li>
+<li>Implemented TF-IDF and cosine similarity from scratch in Python to calculate a weighted resume-job match score and show matched and missing skills.</li>
+</ul>
+<ul class="tags"><li>Django</li><li>Python</li><li>TF-IDF</li><li>Cosine similarity</li></ul>
+</article>
+
+<article class="project">
+<h3>Credit card fraud detection</h3>
+<ul class="pts">
+<li>Built an end-to-end fraud detection system on the ULB credit card dataset (284,807 transactions).</li>
+<li>Compared imbalance-handling techniques (SMOTE, undersampling, class weighting) with Logistic Regression and Random Forest.</li>
+</ul>
+<p class="result">Evaluated with precision, recall, F1 and PR-AUC instead of accuracy, because fraud is a tiny fraction of the data.</p>
+<ul class="tags"><li>Python</li><li>Scikit-learn</li><li>SMOTE</li><li>Logistic Regression</li><li>Random Forest</li></ul>
+</article>
+
+<article class="project">
+<h3>Document Q&amp;A assistant using RAG</h3>
+<ul class="pts">
+<li>Built a fully local Retrieval-Augmented Generation system that answers questions from 8 documents (292 chunks) and shows the source file for every answer, using open-source tools only.</li>
+<li>Split documents into 1000-character chunks with 200 overlap, embedded them with sentence-transformers, and retrieved the top 6 chunks per question from a FAISS index.</li>
+<li>Generated grounded answers with Llama 3.2 on Ollama and built a Streamlit chat interface with a sources panel.</li>
+</ul>
+<p class="result">On a 12-question test set: <strong>100% retrieval accuracy</strong> and <strong>83% answer accuracy</strong>.</p>
+<ul class="tags"><li>Python</li><li>sentence-transformers</li><li>FAISS</li><li>Ollama</li><li>Llama 3.2</li><li>Streamlit</li></ul>
+</article>
+
+<p><a href="https://github.com/Thriksha1103">See the code on GitHub</a></p>
+</section>
+
+<section id="experience">
+<h2>Internships</h2>
+<div class="item">
+<h3>Java Programming Intern, CodeAlpha</h3>
+<p class="meta">1 Jul – 1 Aug 2026</p>
+<p>Completed Java programming tasks that applied core Java and object-oriented programming concepts to practical development problems.</p>
+</div>
+<div class="item">
+<h3>Full Stack Development Intern, Novitech</h3>
+<p class="meta">1 Jul – 1 Aug 2026</p>
+<p>Contributed to full stack web development tasks, working on both front-end and back-end components.</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<dl>
+<dt>Languages</dt><dd>Python, Java (basics), C (basics)</dd>
+<dt>Web</dt><dd>HTML, CSS, JavaScript, Bootstrap</dd>
+<dt>Backend</dt><dd>FastAPI, HTTP and HTTP methods</dd>
+<dt>Database</dt><dd>MySQL, SQL</dd>
+<dt>Data science and ML</dt><dd>Data analysis, Machine Learning, Pandas, NumPy, Scikit-learn</dd>
+<dt>Tools and platforms</dt><dd>Git, Jupyter Notebook, Google Colab</dd>
+<dt>Problem solving</dt><dd>Learning DSA, regular LeetCode practice</dd>
+</dl>
+</section>
+
+<section id="certifications">
+<h2>Certifications</h2>
+<div class="certs">
+<div class="item"><h3>Python Programming</h3><p class="meta">Great Learning</p><p>Python fundamentals, core coding concepts and problem solving.</p></div>
+<div class="item"><h3>AI and ML</h3><p class="meta">TNS India Foundation</p><p>Supervised and unsupervised learning, data preprocessing and model evaluation using Python.</p></div>
+<div class="item"><h3>SQL</h3><p class="meta">SkillRack</p><p>SQL fundamentals, queries and database operations.</p></div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="item">
+<h3>B.Tech Information Technology, Agni College of Technology</h3>
+<p class="meta">2023 – 2027, Chennai. CGPA 7.83/10</p>
+</div>
+<div class="item">
+<h3>Higher Secondary, Pethal Achi Girls Higher Secondary School</h3>
+<p class="meta">Devakottai. 83%</p>
+</div>
+</section>
+
+<footer>
+<p>Want to talk about a role or a project? Write to <a href="mailto:thriksha1103@gmail.com">thriksha1103@gmail.com</a>.</p>
+</footer>
+
+</div>
+</body>
+</html>
